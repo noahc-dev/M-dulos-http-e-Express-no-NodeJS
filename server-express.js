@@ -24,10 +24,3 @@ app.use((req, res) => {
 
 // Deixo o servidor ligado e ouvindo na porta 3000
 app.listen(3000);
-
-// Autonomia: Você conseguiu instalar o Express e rodar os servidores sozinho?
-// Não, precisei pesquisar
-// Capacidade de Explicação: Seus comentários no código mostram que você entendeu a diferença entre res.end() e res.send()?
-// Acredito que sim
-// Curiosidade: O desafio extra (Erro 404) foi implementado com sucesso?
-// Foi sim
